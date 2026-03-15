@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".GrowthInput">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Input Growth"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        android:textSize="50dp"
+        android:textStyle="bold"
+        />
+
+    <EditText
+        android:id="@+id/inputName"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter Name"
+        android:layout_marginTop="20dp"
+        android:inputType="text"
+        android:layout_gravity="center"
+        />
+
+    <EditText
+        android:id="@+id/inputBirdthdate"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter Birthdate"
+        android:layout_marginTop="20dp"
+        android:inputType="text"
+        android:layout_gravity="center"
+        />
+    <EditText
+        android:id="@+id/inputWeight"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter Weight"
+        android:layout_marginTop="20dp"
+        android:inputType="text"
+        android:layout_gravity="center"
+        />
+    <EditText
+        android:id="@+id/inputHeight"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter Height"
+        android:layout_marginTop="20dp"
+        android:inputType="text"
+        android:layout_gravity="center"
+        />
+    <EditText
+        android:id="@+id/inputMilestones"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter MileStones"
+        android:layout_marginTop="20dp"
+        android:inputType="text"
+        android:layout_gravity="center"
+        />
+
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+         />
+
+</LinearLayout>
